@@ -46,6 +46,11 @@ class Book {
         console.log(`Author: ${this.author}`);
         console.log(`Year: ${this.year}`);
     }
+    static findOldestBook(books) {
+    return books.reduce((oldest, current) => {
+        return current.year < oldest.year ? current : oldest;
+    });
+}
 }
 
 export default Book;

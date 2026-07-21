@@ -22,6 +22,15 @@ class EBook extends Book {
         super.printInfo();
         console.log(`File format: ${this.fileFormat}`);
     }
+
+    static createFromBook(book, fileFormat) {
+    return new EBook(
+        book.title,
+        book.author,
+        book.year,
+        fileFormat
+    );
+}
 }
 
 export default EBook;

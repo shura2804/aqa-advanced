@@ -32,10 +32,24 @@ ebook.printInfo();
 
 console.log("----------------");
 
-// Используем сеттеры для изменения значений
+
 book1.title = "Harry Potter and the Chamber of Secrets";
 ebook.fileFormat = "EPUB";
 
-// Используем геттеры для получения значений
+const books = [book1, book2, ebook];
+
+const oldestBook = Book.findOldestBook(books);
+
+console.log("----------------");
+console.log("Oldest book:");
+oldestBook.printInfo();
+
+
 console.log(book1.title);
 console.log(ebook.fileFormat);
+
+console.log("----------------");
+
+const ebookFromBook = EBook.createFromBook(book1, "EPUB");
+
+ebookFromBook.printInfo();
