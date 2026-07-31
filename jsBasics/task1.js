@@ -2,7 +2,7 @@ const text = 'Hello JavaScript';
 const number = 25;
 const isStudent = true;
 const emptyValue = null;
-let notDefined;
+const notDefined = undefined;
 
 console.log(text);
 console.log(number);
